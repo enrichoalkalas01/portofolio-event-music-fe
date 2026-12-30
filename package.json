@@ -104,7 +104,8 @@
     "overrides": {
       "next": "16.5.1",
       "postcss": ">=8.5.18",
-      "serialize-javascript": ">=7.0.3"
+      "serialize-javascript": ">=7.0.3",
+      "semver@^7.0.0": "^7.8.6"
     }
   }
 }
